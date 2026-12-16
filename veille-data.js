@@ -1,8 +1,14 @@
 // Fichier genere automatiquement par scripts/update-veille.py - ne pas modifier a la main.
 window.VEILLE_DATA = {
-  "updatedAt": "2026-12-16T00:48:38+00:00",
+  "updatedAt": "2026-12-16T15:41:21+00:00",
   "source": "https://cert.cyber.gouv.fr/feed/",
   "articles": [
+    {
+      "title": "Vulnérabilité dans GitLab (15 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1738/",
+      "date": "2026-12-15T00:00:00+00:00",
+      "excerpt": "Une vulnérabilité a été découverte dans GitLab. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance."
+    },
     {
       "title": "Bulletin d'actualité CERTFR-2026-ACT-052 (14 décembre 2026)",
       "link": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-052/",
@@ -32,12 +38,6 @@ window.VEILLE_DATA = {
       "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1731/",
       "date": "2026-12-11T00:00:00+00:00",
       "excerpt": "De multiples vulnérabilités ont été découvertes dans Microsoft Windows. Elles permettent à un attaquant de provoquer une élévation de privilèges."
-    },
-    {
-      "title": "Multiples vulnérabilités dans Siemens Desigo CC (11 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1723/",
-      "date": "2026-12-11T00:00:00+00:00",
-      "excerpt": "De multiples vulnérabilités ont été découvertes dans Siemens Desigo CC. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance et une atteinte à la confidentialité des données."
     }
   ]
 };
