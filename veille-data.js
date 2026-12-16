@@ -1,6 +1,6 @@
 // Fichier genere automatiquement par scripts/update-veille.py - ne pas modifier a la main.
 window.VEILLE_DATA = {
-  "updatedAt": "2026-12-14T21:46:25+00:00",
+  "updatedAt": "2026-12-16T00:48:38+00:00",
   "source": "https://cert.cyber.gouv.fr/feed/",
   "articles": [
     {
