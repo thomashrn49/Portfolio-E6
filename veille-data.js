@@ -1,8 +1,32 @@
 // Fichier genere automatiquement par scripts/update-veille.py - ne pas modifier a la main.
 window.VEILLE_DATA = {
-  "updatedAt": "2026-12-22T12:13:42+00:00",
+  "updatedAt": "2026-12-23T11:53:56+00:00",
   "source": "https://cert.cyber.gouv.fr/feed/",
   "articles": [
+    {
+      "title": "Multiples vulnérabilités dans les produits Apple (22 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1748/",
+      "date": "2026-12-22T00:00:00+00:00",
+      "excerpt": "De multiples vulnérabilités ont été découvertes dans les produits Apple. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance et une atteinte à la confidentialité des données."
+    },
+    {
+      "title": "Vulnérabilité dans les produits Carel (22 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1750/",
+      "date": "2026-12-22T00:00:00+00:00",
+      "excerpt": "Une vulnérabilité a été découverte dans les produits Carel. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité."
+    },
+    {
+      "title": "Vulnérabilité dans PingIdentity PingAM (22 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1747/",
+      "date": "2026-12-22T00:00:00+00:00",
+      "excerpt": "Une vulnérabilité a été découverte dans PingIdentity PingAM. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité."
+    },
+    {
+      "title": "Vulnérabilité dans les produits Vitejs (22 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1749/",
+      "date": "2026-12-22T00:00:00+00:00",
+      "excerpt": "Une vulnérabilité a été découverte dans les produits Vitejs. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance."
+    },
     {
       "title": "Menace associée aux environnements agentiques offensifs et recommandations (21 décembre 2026)",
       "link": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2026-CTI-011/",
@@ -14,30 +38,6 @@ window.VEILLE_DATA = {
       "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1746/",
       "date": "2026-12-18T00:00:00+00:00",
       "excerpt": "Une vulnérabilité a été découverte dans le noyau Linux (DirtyWrap). Elle permet à un attaquant de provoquer une élévation de privilèges."
-    },
-    {
-      "title": "Vulnérabilité dans Node.js (18 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1745/",
-      "date": "2026-12-18T00:00:00+00:00",
-      "excerpt": "Une vulnérabilité a été découverte dans Node.js. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un déni de service à distance."
-    },
-    {
-      "title": "Vulnérabilité dans Sonicwall Secure Mobile Access 1000 (18 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-024/",
-      "date": "2026-12-18T00:00:00+00:00",
-      "excerpt": "Le 17 décembre 2026, SonicWall a publié un avis de sécurité concernant la vulnérabilité CVE-2026-152654. Celle-ci permet à un attaquant distant non authentifié de contourner le mécanisme d'authentification de l'interface"
-    },
-    {
-      "title": "Evolution des publications vulnérabilités du CERT-FR (17 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-053/",
-      "date": "2026-12-17T00:00:00+00:00",
-      "excerpt": "Depuis plus de 26 ans, le CERT-FR publie sur son site des avis de sécurité, alertes et bulletins d’actualité destinés à informer des vulnérabilités affectant des logiciels utilisés par ses bénéficiaires. Le CERT-FR a ain"
-    },
-    {
-      "title": "Vulnérabilité dans Drupal (17 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1741/",
-      "date": "2026-12-17T00:00:00+00:00",
-      "excerpt": "Une vulnérabilité a été découverte dans Drupal. Elle permet à un attaquant de provoquer une atteinte à la confidentialité des données."
     }
   ]
 };
