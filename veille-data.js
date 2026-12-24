@@ -1,8 +1,20 @@
 // Fichier genere automatiquement par scripts/update-veille.py - ne pas modifier a la main.
 window.VEILLE_DATA = {
-  "updatedAt": "2026-12-23T11:53:56+00:00",
+  "updatedAt": "2026-12-24T11:59:11+00:00",
   "source": "https://cert.cyber.gouv.fr/feed/",
   "articles": [
+    {
+      "title": "Vulnérabilité dans Evidian Web Access Manager (23 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1751/",
+      "date": "2026-12-23T00:00:00+00:00",
+      "excerpt": "Une vulnérabilité a été découverte dans Evidian Web Access Manager. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité."
+    },
+    {
+      "title": "Vulnérabilité dans MongoDB Ops Manager (23 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1752/",
+      "date": "2026-12-23T00:00:00+00:00",
+      "excerpt": "Une vulnérabilité a été découverte dans MongoDB Ops Manager. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité."
+    },
     {
       "title": "Multiples vulnérabilités dans les produits Apple (22 décembre 2026)",
       "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1748/",
@@ -26,18 +38,6 @@ window.VEILLE_DATA = {
       "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1749/",
       "date": "2026-12-22T00:00:00+00:00",
       "excerpt": "Une vulnérabilité a été découverte dans les produits Vitejs. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance."
-    },
-    {
-      "title": "Menace associée aux environnements agentiques offensifs et recommandations (21 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2026-CTI-011/",
-      "date": "2026-12-21T00:00:00+00:00",
-      "excerpt": "Les membres du Centre de Coordination des Crises Cyber (C4*) ont connaissance de plusieurs incidents de sécurité liés à l’utilisation par les attaquants d’outils exploitant le potentiel de l’intelligence artificielle (IA"
-    },
-    {
-      "title": "Vulnérabilité dans le noyau Linux (DirtyWrap) (18 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1746/",
-      "date": "2026-12-18T00:00:00+00:00",
-      "excerpt": "Une vulnérabilité a été découverte dans le noyau Linux (DirtyWrap). Elle permet à un attaquant de provoquer une élévation de privilèges."
     }
   ]
 };
