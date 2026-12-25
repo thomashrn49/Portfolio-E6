@@ -1,8 +1,20 @@
 // Fichier genere automatiquement par scripts/update-veille.py - ne pas modifier a la main.
 window.VEILLE_DATA = {
-  "updatedAt": "2026-12-24T11:59:11+00:00",
+  "updatedAt": "2026-12-25T11:50:39+00:00",
   "source": "https://cert.cyber.gouv.fr/feed/",
   "articles": [
+    {
+      "title": "Vulnérabilité dans Apache Tomcat (24 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1753/",
+      "date": "2026-12-24T00:00:00+00:00",
+      "excerpt": "Une vulnérabilité a été découverte dans Apache Tomcat. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité."
+    },
+    {
+      "title": "Multiples vulnérabilités dans les produits Papercut (24 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-025/",
+      "date": "2026-12-24T00:00:00+00:00",
+      "excerpt": "Le 24 décembre 2026, l'éditeur PaperCut a publié une annonce anticipée d'une mise à jour de sécurité importante des produits PaperCut NG et MF, planifiée le 29 décembre 2026. Les identifiants CVE ainsi que les détails te"
+    },
     {
       "title": "Vulnérabilité dans Evidian Web Access Manager (23 décembre 2026)",
       "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1751/",
@@ -26,18 +38,6 @@ window.VEILLE_DATA = {
       "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1750/",
       "date": "2026-12-22T00:00:00+00:00",
       "excerpt": "Une vulnérabilité a été découverte dans les produits Carel. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité."
-    },
-    {
-      "title": "Vulnérabilité dans PingIdentity PingAM (22 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1747/",
-      "date": "2026-12-22T00:00:00+00:00",
-      "excerpt": "Une vulnérabilité a été découverte dans PingIdentity PingAM. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité."
-    },
-    {
-      "title": "Vulnérabilité dans les produits Vitejs (22 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1749/",
-      "date": "2026-12-22T00:00:00+00:00",
-      "excerpt": "Une vulnérabilité a été découverte dans les produits Vitejs. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance."
     }
   ]
 };
